@@ -1,0 +1,16 @@
+*   7b086ee Merge pull request #1 from twonlabs/feature/sensor
+|\  
+| * 538d9b6 센서 설정 추가
+|/  
+*   ba57470 속도 1.5로 충돌 해결
+|\  
+| * a6616d4 속도 2.0으로 변경
+* | d56c92b 속도 1.5로 변경
+|/  
+*   c9d7e76 Merge branch 'main' of https://github.com/twonlabs/final-day15
+|\  
+| * 5274950 README 설명 추가
+* | 89be807 팀원 목록 추가
+|/  
+* d69549a 설정 파일 추가
+* eab6ca9 Initial commit
