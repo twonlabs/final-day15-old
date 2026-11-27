@@ -1,3 +1,12 @@
+*   b37492d Merge pull request #4 from twonlabs/feature/battery
+|\  
+| * e1e875f 배터리 설정 추가
+|/  
+*   ffde307 Merge pull request #3 from twonlabs/feature/speed-safe
+|\  
+| * 2dd627b 속도 1.0으로 변경
+|/  
+* a156b26 작업 기록 저장
 *   7b086ee Merge pull request #1 from twonlabs/feature/sensor
 |\  
 | * 538d9b6 센서 설정 추가
